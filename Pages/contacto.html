@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="es" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Q-core — Contacto</title>
+  <meta name="description" content="Formulario de contacto, ubicación y agendamiento de citas.">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- WhatsApp -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/contacto.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+  <header class="border-bottom">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-qcore fixed-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="../index.html" title="Ir al inicio">
+          <img src="../assets/img/Logo.png" alt="Logo de Q-core" class="logo-qcore" loading="lazy">
+          <span>Hazlo fácil</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain"
+          aria-controls="navMain" aria-expanded="false" aria-label="Mostrar menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div id="navMain" class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="../index.html" title="Inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="servicios.html" title="Servicios">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="contacto.html" title="Contacto">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="pt-navbar">
+    <section class="py-5">
+      <div class="container">
+        <h1 class="display-6 fw-bold">Contacto</h1>
+        <p class="lead text-secondary mb-0">Complete el formulario. Respondemos en menos de 24 horas.</p>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+
+          <!-- FORMULARIO -->
+          <div class="col-lg-6">
+            <div class="p-4 p-md-5 shadow-sm rounded-5 bg-white">
+              <h2 class="h4 fw-bold mb-3">Escríbanos</h2>
+
+              <form id="form-contacto" class="row g-3 needs-validation" novalidate>
+                <div class="col-md-6">
+                  <label for="nombre" class="form-label">Nombre completo</label>
+                  <input class="form-control" type="text" id="nombre" name="nombre"
+                    placeholder="Ej. Laura Pérez" title="Ingresa tu nombre completo" required>
+                  <div class="invalid-feedback">Ingrese su nombre completo.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="correo" class="form-label">Correo electrónico</label>
+                  <input class="form-control" type="email" id="correo" name="correo"
+                    placeholder="Ej. correo@empresa.com" title="Ingresa un correo válido" required>
+                  <div class="invalid-feedback">Ingrese un correo válido.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="telefono" class="form-label">Teléfono</label>
+                  <input class="form-control" type="tel" id="telefono" name="telefono"
+                    placeholder="+57 300 605 3140"
+                    pattern="^[0-9+()\-\\s]{7,20}$"
+                    title="Solo números y símbolos + ( ) -"
+                    required>
+                  <div class="form-text">Solo números y símbolos + ( ) -</div>
+                  <div class="invalid-feedback">Ingrese un teléfono válido (solo números y + ( ) - ).</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="tipoOrg" class="form-label">Tipo de organización</label>
+                  <select id="tipoOrg" name="tipoOrg" class="form-select" required title="Selecciona una opción">
+                    <option value="" selected disabled>Seleccione...</option>
+                    <option value="laboratorio">Laboratorio de ensayo / calibración</option>
+                    <option value="alimentos">Empresa de alimentos (ISO 22000 / HACCP)</option>
+                    <option value="clinico">Laboratorio clínico</option>
+                    <option value="otro">Otro</option>
+                  </select>
+                  <div class="invalid-feedback">Seleccione un tipo de organización.</div>
+                </div>
+
+                <div class="col-md-12">
+                  <label for="servicio" class="form-label">Servicio</label>
+                  <select class="form-select" id="servicio" name="servicio" required title="Selecciona un servicio">
+                    <option value="" selected disabled>Seleccione...</option>
+                    <option value="essential">Essential Lab</option>
+                    <option value="professional">Professional Lab</option>
+                    <option value="enterprise">Enterprise Lab Infinity</option>
+                    <option value="implementacion">Implementación</option>
+                    <option value="auditoria">Auditoría / Cumplimiento</option>
+                    <option value="integraciones">Integraciones</option>
+                  </select>
+                  <div class="invalid-feedback">Seleccione un servicio.</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="mensaje" class="form-label">Mensaje</label>
+                  <textarea class="form-control" id="mensaje" name="mensaje" rows="5"
+                    placeholder="Ej. Queremos implementar trazabilidad y portal cliente"
+                    title="Describe tu necesidad" required></textarea>
+                  <div class="invalid-feedback">Escriba su mensaje.</div>
+                </div>
+
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="acepto" required>
+                    <label class="form-check-label" for="acepto">
+                      Acepto el tratamiento de mis datos (<a href="#" class="link-secondary">política de privacidad</a>)
+                    </label>
+                    <div class="invalid-feedback">Debe aceptar para continuar.</div>
+                  </div>
+                </div>
+
+                <div class="col-12 d-flex justify-content-end gap-2">
+                  <button type="button" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalCita">
+                    Agendar
+                  </button>
+                  <button type="submit" class="btn btn-warning fw-semibold" id="btnEnviar">Enviar</button>
+                </div>
+              </form>
+
+              <div id="alert-ok" class="alert alert-success mt-3 d-none" role="status">
+                Gracias. Hemos recibido su mensaje y responderemos pronto.
+              </div>
+            </div>
+          </div>
+
+          <!-- MAPA + DATOS DE CONTACTO -->
+          <div class="col-lg-6">
+            <h2 class="h5 fw-bold mb-3">Ubicación</h2>
+
+            <div class="ratio ratio-4x3 rounded-4 overflow-hidden shadow-sm">
+              <iframe
+                title="Ubicación Q-core en Medellín"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d130717.59055768867!2d-75.66361333790053!3d6.244367695269607!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4428dfb80fad05%3A0x42137cfcc7b53b56!2sMedell%C3%ADn%2C%20Antioquia!5e1!3m2!1ses!2sco!4v1777836224490!5m2!1ses!2sco"
+                style="border:0;" allowfullscreen loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <div class="card border-0 shadow-sm rounded-4 mt-3">
+              <div class="card-body">
+                <h3 class="h6 fw-bold mb-2">Datos de contacto</h3>
+                <ul class="list-group list-group-flush">
+                  <li class="list-group-item px-0">
+                    <i class="bi bi-telephone-fill me-2 text-qcore" aria-hidden="true"></i>
+                    <a href="tel:+573006053140" class="link-body-emphasis">+57 300 605 3140</a>
+                  </li>
+                  <li class="list-group-item px-0">
+                    <i class="bi bi-envelope-fill me-2 text-qcore" aria-hidden="true"></i>
+                    <a href="mailto:servicioalcliente@q-core.com.co" class="link-body-emphasis">servicioalcliente@q-core.com.co</a>
+                  </li>
+                  <li class="list-group-item px-0">
+                    <i class="bi bi-geo-alt-fill me-2 text-qcore" aria-hidden="true"></i>
+                    Medellín, Colombia.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- WhatsApp flotante (logo real) -->
+  <a href="https://wa.me/573006053140"
+     class="btn btn-success btn-lg rounded-circle shadow position-fixed end-0 bottom-0 m-4 z-3 whatsapp-float"
+     target="_blank" rel="noopener" aria-label="WhatsApp">
+    <i class="bi bi-whatsapp" aria-hidden="true"></i>
+  </a>
+
+  <!-- Agendar cita -->
+  <div class="modal fade" id="modalCita" tabindex="-1" aria-labelledby="modalCitaLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="modal-title fs-5" id="modalCitaLabel">Agendar cita</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <label class="form-label" for="fechaCita">Fecha</label>
+          <input class="form-control mb-3" type="date" id="fechaCita">
+
+          <label class="form-label" for="horaCita">Hora</label>
+          <input class="form-control" type="time" id="horaCita">
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+          <button type="button" class="btn btn-primary" id="btnConfirmarCita">Confirmar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast informativo -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="toastInfo" class="toast" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body">Respuesta promedio: menos de 24 horas.</div>
+        <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+      </div>
+    </div>
+  </div>
+
+ <!-- FOOTER -->
+  <footer class="py-4 bg-qcore text-light mt-auto">
+    <div class="container small">
+      <div class="row gy-3 align-items-center">
+        <!-- IZQUIERDA -->
+        <div class="col-12 col-md-6 d-flex flex-column justify-content-center text-start">
+          <p class="mb-1">
+            Conoce los planes en
+            <a class="link-light text-decoration-underline" href="pages/servicios.html">Servicios</a>.
+          </p>
+          <p class="mb-1">Atención: Lunes a Viernes de 9:00 a 18:00</p>
+          <p class="mb-0">&copy; <span id="year"></span> Q-core. Todos los derechos reservados.</p>
+        </div>
+
+        <!-- DERECHA -->
+        <div class="col-12 col-md-6 d-flex flex-column justify-content-center text-md-end text-start">
+          <address id="direccion" class="mb-0">
+Medellín, Colombia
+Email: servicioalcliente@q-core.com.co
+Teléfono: (+57) 300 605 3140
+Instagram: @q_coresas
+          </address>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/contacto.js"></script>
+</body>
+</html>

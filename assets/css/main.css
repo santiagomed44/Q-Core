@@ -1,0 +1,64 @@
+:root{
+  --qcore-primary: #0B66C3;  /* azul “barras del logo” */
+  --qcore-accent:  #F7A723;  /* naranja */
+}
+
+body{
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* Espacio para navbar fixed-top */
+.pt-navbar{
+  padding-top: 88px;
+}
+
+/* Color corporativo */
+.bg-qcore{
+  background-color: var(--qcore-primary) !important;
+}
+
+/* Botón “Ver servicios” visible */
+.btn-outline-qcore{
+  --bs-btn-color: var(--qcore-primary);
+  --bs-btn-border-color: var(--qcore-primary);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--qcore-primary);
+  --bs-btn-hover-border-color: var(--qcore-primary);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--qcore-primary);
+  --bs-btn-active-border-color: var(--qcore-primary);
+}
+
+.text-qcore{ color: var(--qcore-primary) !important; }
+
+/* Accesibilidad: foco visible */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible{
+  outline: 3px solid var(--qcore-accent);
+  outline-offset: 2px;
+}
+
+/* Logo */
+.logo-qcore{
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Footer */
+#direccion{
+  white-space: pre-line;
+  font-style: normal;
+}
+
+/* Botón de caja */
+.feature-btn{
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  padding: 1.25rem;
+}

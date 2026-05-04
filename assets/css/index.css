@@ -1,0 +1,84 @@
+.hero-qcore{
+  background:
+    radial-gradient(1200px 600px at 10% 20%, rgba(11,102,195,0.14), transparent),
+    radial-gradient(900px 400px at 90% 10%, rgba(247,167,35,0.14), transparent);
+}
+
+/* Carrusel */
+#carouselHero .carousel-item img{
+  width: 100%;
+  height: clamp(260px, 40vw, 420px);
+  object-fit: cover;
+}
+
+#carouselHero .carousel-caption{
+  background: rgba(0, 0, 0, 0.58);
+  border-radius: .75rem;
+  padding: .75rem 1rem;
+}
+
+#carouselHero .carousel-control-prev-icon,
+#carouselHero .carousel-control-next-icon{
+  filter: invert(1) grayscale(100%);
+}
+
+#carouselHero .carousel-indicators [data-bs-target]{
+  background-color: #0B66C3;
+  opacity: .85;
+}
+
+#carouselHero .carousel-indicators .active{
+  background-color: #F7A723;
+  opacity: 1;
+}
+
+/* Tarjetas de beneficios con imagen de fondo */
+.feature-card{
+  position: relative;
+  overflow: hidden;
+  border-radius: 1rem;
+  min-height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.feature-card::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.88);
+  z-index: 0;
+}
+
+.feature-card > *{
+  position: relative;
+  z-index: 1;
+}
+
+.feature-card--trazabilidad{
+  background-image: url("../img/Trazabilidad.png");
+}
+
+.feature-card--productividad{
+  background-image: url("../img/Indicadores.png");
+}
+
+.feature-card--cumplimiento{
+  background-image: url("../img/Laboratorio.png");
+}
+
+.feature-card--acompanamiento{
+  background-image: url("../img/Portal clientes.png");
+}
+
+.feature-detail{
+  background: rgba(255,255,255,0.95);
+}
+
+/* Mascota */
+.mascota-qcore{
+  max-width: 260px;
+  width: 100%;
+  height: auto;
+}
